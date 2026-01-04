@@ -59,8 +59,9 @@ form select,button,input{
     margin-left: 1rem;
     background-color: burlywood;
 }
-.exRate{
+.msgdis{
     margin:2rem 0 2rem 0;
+    color: black;
     
 }
 form button{
